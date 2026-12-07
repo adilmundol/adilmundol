@@ -113,12 +113,20 @@ Computer Science graduate with over a year of hands-on experience in IT operatio
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adilmundol&show_icons=true&theme=tokyonight" alt="adilmundol stats" />
-</p>
+<!--
+Stats cards removed because the public github-readme-stats instance is rate-limited and often shows broken images.
+To bring them back, self-host the project on your own Vercel account, then use your own domain below:
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adilmundol&layout=compact&theme=tokyonight" alt="adilmundol top langs" />
+  <img src="https://YOUR-OWN-DOMAIN.vercel.app/api?username=adilmundol&show_icons=true&theme=tokyonight" alt="adilmundol stats" />
+</p>
+<p align="center">
+  <img src="https://YOUR-OWN-DOMAIN.vercel.app/api/top-langs/?username=adilmundol&layout=compact&theme=tokyonight" alt="adilmundol top langs" />
+</p>
+-->
+
+<p align="center">
+  <a href="https://github.com/adilmundol?tab=repositories"><img src="https://img.shields.io/badge/GitHub-adilmundol-181717?style=flat&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </p>
 
 ---
