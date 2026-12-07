@@ -16,7 +16,7 @@ Computer Science graduate with over a year of hands-on experience in IT operatio
 - 🎓 B.Tech in **Computer Science & Engineering**, Vimal Jyothi Engineering College, Chemperi, Kannur (CGPA: 7.24).
 - 🗣️ Languages: English, Malayalam, Hindi (Basic).
 - 📫 Reach me at **adilmundol@gmail.com**
-- 🌐 Portfolio: [adilm-portfolio.com]([https://adilm-portfolio.com](https://adilmundol.github.io/adilm-portfolio/))
+- 🌐 Portfolio: [adilmundol.github.io/adilm-portfolio](https://adilmundol.github.io/adilm-portfolio/)
 
 ---
 
@@ -136,7 +136,7 @@ To bring them back, self-host the project on your own Vercel account, then use y
 <p align="left">
   <a href="https://linkedin.com/in/adilmundol/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
   <a href="mailto:adilmundol@gmail.com"><img align="center" src="https://img.shields.io/badge/Email-adilmundol%40gmail.com-c0392b?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://adilm-portfolio.com" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-adilm--portfolio.com-0e75b6?style=flat" alt="Portfolio" /></a>
+  <a href="https://adilmundol.github.io/adilm-portfolio/" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-adilmundol.github.io%2Fadilm--portfolio-0e75b6?style=flat" alt="Portfolio" /></a>
 </p>
 
 ---
