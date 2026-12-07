@@ -16,7 +16,7 @@ Computer Science graduate with over a year of hands-on experience in IT operatio
 - 🎓 B.Tech in **Computer Science & Engineering**, Vimal Jyothi Engineering College, Chemperi, Kannur (CGPA: 7.24).
 - 🗣️ Languages: English, Malayalam, Hindi (Basic).
 - 📫 Reach me at **adilmundol@gmail.com**
-- 🌐 Portfolio: [adilm-portfolio.com](https://adilm-portfolio.com)
+- 🌐 Portfolio: [adilm-portfolio.com]([https://adilm-portfolio.com](https://adilmundol.github.io/adilm-portfolio/))
 
 ---
 
